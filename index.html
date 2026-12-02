@@ -1,0 +1,1290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dota2老奶奶一次_Dota2老奶奶单杀集锦_老奶奶辅助玩法攻略</title>
+<meta name="description" content="Dota2老奶奶一次官方网站，专注Dota2老奶奶（寒冬飞龙）单杀、辅助、团战技巧的原创高清内容社区，企业级视频门户，汇聚优质创作者与专业教学。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1a'/%3E%3Cpath d='M20 46c0-10 6-16 12-22 6 6 12 12 12 22z' fill='%2345e0c0'/%3E%3Ccircle cx='32' cy='20' r='4' fill='%23ffb347'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b0f1a;
+  --bg2:#111726;
+  --card:#151c2d;
+  --line:#25324a;
+  --txt:#e6edf7;
+  --muted:#93a3bd;
+  --neon:#45e0c0;
+  --neon2:#ffb347;
+  --hot:#ff5c8a;
+  --radius:14px;
+  --maxw:1180px;
+  --stick:132px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  background:var(--bg);
+  color:var(--txt);
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.neon{color:var(--neon)}
+.gold{color:var(--neon2)}
+
+/* ---------- 吸顶区 ---------- */
+.sticky-top{position:sticky;top:0;z-index:60}
+.announce{
+  background:linear-gradient(90deg,#123c35,#1c2b4a 55%,#3a2440);
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+  padding:8px 0;
+  overflow:hidden;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.announce .tag{
+  background:var(--neon);color:#062018;font-weight:700;
+  border-radius:4px;padding:1px 8px;font-size:12px;flex:none;
+}
+.announce .txt{overflow:hidden;text-overflow:ellipsis;color:#d5e6ff}
+.announce .txt b{color:var(--neon2);font-weight:600}
+
+header.site{
+  background:rgba(11,15,26,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:22px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;flex:none}
+.logo .mark{
+  width:32px;height:32px;border-radius:9px;
+  background:radial-gradient(circle at 30% 25%,var(--neon),#1b7d6c 70%);
+  display:grid;place-items:center;color:#04140f;font-size:15px;font-weight:900;
+}
+.logo small{display:block;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:1px}
+nav.main{display:flex;gap:4px;flex:1;min-width:0}
+nav.main a{
+  font-size:14px;color:#c8d5e8;padding:8px 12px;border-radius:8px;white-space:nowrap;
+  transition:.2s;
+}
+nav.main a:hover{background:#1b2436;color:var(--neon)}
+.search{
+  display:flex;align-items:center;gap:0;background:#141c2c;border:1px solid var(--line);
+  border-radius:10px;overflow:hidden;flex:none;
+}
+.search input{
+  background:transparent;border:0;outline:none;color:var(--txt);
+  padding:8px 12px;width:170px;font-size:13px;
+}
+.search input::placeholder{color:#6c7c97}
+.search button{
+  background:var(--neon);border:0;color:#04221b;font-weight:700;
+  padding:8px 14px;cursor:pointer;font-size:13px;
+}
+.search button:hover{filter:brightness(1.1)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--txt);
+  border-radius:8px;padding:6px 10px;cursor:pointer;font-size:18px;line-height:1}
+.mobile-menu{display:none;background:#0e1421;border-bottom:1px solid var(--line);padding:10px 0}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:10px 20px;font-size:14px;border-bottom:1px solid #1a2233}
+.search-feedback{
+  display:none;font-size:12px;color:var(--neon);
+  padding:6px 20px 4px;
+}
+.search-feedback.show{display:block}
+
+/* ---------- 按钮 ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:6px;border-radius:10px;
+  padding:10px 18px;font-size:14px;font-weight:700;cursor:pointer;border:1px solid transparent;
+  transition:.2s;
+}
+.btn-primary{background:var(--neon);color:#04221b}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--neon);color:var(--neon)}
+.btn-gold{background:transparent;border-color:var(--neon2);color:var(--neon2)}
+.btn-gold:hover{background:var(--neon2);color:#231500}
+
+/* ---------- Hero ---------- */
+.hero{padding:54px 0 40px;background:
+  radial-gradient(700px 320px at 85%-10%,rgba(69,224,192,.14),transparent 70%),
+  radial-gradient(500px 260px at 5% 0%,rgba(255,179,71,.08),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;
+  color:var(--neon);border:1px solid #235244;background:#0f2a25;
+  padding:4px 12px;border-radius:20px;margin-bottom:18px;
+}
+h1{
+  font-size:clamp(30px,4.6vw,52px);line-height:1.18;letter-spacing:1px;
+  font-weight:900;margin-bottom:18px;
+}
+h1 .hl{
+  background:linear-gradient(100deg,var(--neon),var(--neon2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:16px;color:#b7c6db;margin-bottom:14px;max-width:560px}
+.hero .intro{font-size:14px;color:var(--muted);max-width:580px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:520px}
+.stat{
+  background:linear-gradient(160deg,#151d2f,#101623);
+  border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+}
+.stat .num{font-size:24px;font-weight:800;color:var(--neon);letter-spacing:.5px}
+.stat .num small{font-size:13px;color:var(--neon2);font-weight:600}
+.stat .lb{font-size:12px;color:var(--muted);margin-top:2px}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;border:1px solid #2b3b58;
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.9),0 0 0 1px rgba(69,224,192,.08);
+  background:#0d1420;
+}
+.hero-visual .badge{
+  position:absolute;right:14px;bottom:14px;background:rgba(6,12,20,.82);
+  border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12px;color:#cfe4ff;
+  backdrop-filter:blur(6px);
+}
+.hero-visual .badge b{color:var(--neon2)}
+
+/* ---------- 通用 section ---------- */
+section{padding:56px 0}
+.sec-head{margin-bottom:30px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,3vw,30px);letter-spacing:.5px;line-height:1.3}
+.sec-head .sub{font-size:13.5px;color:var(--muted);max-width:620px;margin-top:6px}
+.kicker{font-size:12px;letter-spacing:3px;color:var(--neon);margin-bottom:8px;text-transform:uppercase}
+.divider{height:1px;background:linear-gradient(90deg,var(--line),transparent);margin:0}
+
+/* ---------- 解析 ---------- */
+.analysis{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px}
+.analysis h3{font-size:19px;margin:26px 0 10px;color:#eaf3ff}
+.analysis h3:first-child{margin-top:0}
+.analysis p{font-size:14.5px;color:#b6c4d8;margin-bottom:10px}
+.analysis strong{color:var(--neon)}
+.aside-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;margin-bottom:18px;
+}
+.aside-card h4{font-size:14px;color:var(--neon2);letter-spacing:1px;margin-bottom:12px}
+.aside-card ol{list-style:none;counter-reset:n}
+.aside-card ol li{
+  counter-increment:n;font-size:13px;color:#b9c8dd;padding:8px 0 8px 30px;position:relative;
+  border-bottom:1px dashed #222e44;
+}
+.aside-card ol li:last-child{border-bottom:0}
+.aside-card ol li::before{
+  content:counter(n,decimal-leading-zero);position:absolute;left:0;top:8px;
+  color:var(--neon);font-weight:800;font-size:12px;
+}
+.aside-card .mini{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* ---------- 视频区 ---------- */
+.video-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+.feature-video{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  transition:.25s;
+}
+.feature-video:hover{border-color:#31516b;transform:translateY(-3px)}
+.feature-video .cover{position:relative;aspect-ratio:16/9;background:#0a1018}
+.feature-video .cover img{width:100%;height:100%;object-fit:cover}
+.play{
+  position:absolute;inset:0;display:grid;place-items:center;
+}
+.play span{
+  width:64px;height:64px;border-radius:50%;background:rgba(6,18,16,.7);
+  border:2px solid var(--neon);display:grid;place-items:center;color:var(--neon);
+  font-size:20px;transition:.2s;
+}
+.feature-video:hover .play span{background:var(--neon);color:#04221b}
+.feature-body{padding:20px 22px 22px}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{
+  font-size:11.5px;padding:2px 9px;border-radius:20px;border:1px solid #2b3b55;color:#9fb4d0;
+  background:#111a2a;
+}
+.tag.hot{border-color:#5c2a3c;color:var(--hot);background:#22111a}
+.feature-body h3{font-size:19px;line-height:1.45;margin-bottom:8px}
+.feature-body p{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.meta{display:flex;gap:14px;font-size:12px;color:#7d8faa;flex-wrap:wrap;margin-bottom:14px}
+.actions{display:flex;gap:18px;font-size:13px;flex-wrap:wrap}
+.act{
+  background:none;border:0;color:#9fb2cb;cursor:pointer;display:inline-flex;align-items:center;gap:5px;
+  font-size:13px;padding:4px 0;transition:.15s;font-family:inherit;
+}
+.act:hover{color:var(--neon)}
+.act.on{color:var(--hot)}
+.act.on .heart{color:var(--hot)}
+.act .heart{font-size:15px;line-height:1}
+.vlist{display:flex;flex-direction:column;gap:12px}
+.vitem{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;
+  background:#121a29;border:1px solid #1e2a3f;border-radius:12px;padding:13px 16px;
+  transition:.2s;
+}
+.vitem:hover{border-color:#31516b;background:#141e30}
+.vitem h4{font-size:14.5px;line-height:1.45;margin-bottom:3px}
+.vitem .small{font-size:12px;color:var(--muted)}
+.vitem .no{font-size:20px;font-weight:900;color:#2c3d57;font-variant-numeric:tabular-nums}
+.vitem .acts{display:flex;gap:12px;margin-top:6px}
+
+/* ---------- 专题 ---------- */
+.topics{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:flex;flex-direction:column;gap:10px;transition:.2s;
+}
+.topic:hover{border-color:#3a5a78;transform:translateY(-3px)}
+.topic .status{
+  align-self:flex-start;font-size:11.5px;padding:2px 10px;border-radius:20px;
+  background:#0f2a25;color:var(--neon);border:1px solid #235244;
+}
+.topic .status.done{background:#241c11;color:var(--neon2);border-color:#4a3a1c}
+.topic h3{font-size:17px;line-height:1.4}
+.topic p{font-size:13px;color:var(--muted)}
+.topic ul{list-style:none;margin-top:auto;border-top:1px dashed #253248;padding-top:10px}
+.topic li{font-size:12.5px;color:#aabdd6;padding:4px 0 4px 14px;position:relative}
+.topic li::before{content:"›";position:absolute;left:0;color:var(--neon)}
+.topic .cover{aspect-ratio:16/7;border-radius:10px;overflow:hidden;margin-bottom:4px}
+.topic .cover img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- 作者 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  transition:.2s;
+}
+.author:hover{border-color:#3a5a78}
+.avatar{
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+  font-size:22px;font-weight:900;color:#04140f;flex:none;
+}
+.author h3{font-size:16px;margin-bottom:2px}
+.author .field{font-size:12px;color:var(--neon2);margin-bottom:6px;letter-spacing:.5px}
+.author p{font-size:12.5px;color:var(--muted);line-height:1.7}
+.author .stats-row{display:flex;gap:14px;font-size:12px;color:#8ea3c0;margin-top:8px;flex-wrap:wrap}
+.author .stats-row b{color:var(--txt);font-weight:700}
+.lnk{border:0;background:none;color:var(--neon);font-size:12.5px;cursor:pointer;padding:0;font-family:inherit}
+.lnk:hover{text-decoration:underline}
+
+/* ---------- 评论 ---------- */
+.comments{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comment{
+  background:#121a29;border:1px solid #1e2a3f;border-radius:12px;padding:16px 18px;
+}
+.comment .top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#04140f}
+.comment .who{font-size:13px;font-weight:700}
+.comment .star{font-size:11px;color:var(--neon2);margin-left:auto;letter-spacing:1px}
+.comment p{font-size:13px;color:#adc0d8}
+.rating-summary{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;
+  background:linear-gradient(120deg,#122030,#0f1826);
+  border:1px solid #27384f;border-radius:var(--radius);padding:22px;margin-bottom:22px;
+}
+.rating-summary .big{font-size:44px;font-weight:900;color:var(--neon);line-height:1}
+.rating-summary .big small{font-size:14px;color:var(--muted);font-weight:400}
+.rating-summary .bars{display:flex;flex-direction:column;gap:7px}
+.bar{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted)}
+.bar .track{flex:1;height:7px;border-radius:6px;background:#1b2639;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--neon),#2a9e8b);border-radius:6px}
+
+/* ---------- 榜单 + 动态 ---------- */
+.board-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:start}
+.rank{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank .rh{display:flex;gap:8px;padding:14px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);flex-wrap:wrap}
+.rank .rh b{color:var(--neon)}
+.rank ol{list-style:none}
+.rank li{
+  display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;
+  padding:13px 16px;border-bottom:1px solid #1a2437;font-size:13.5px;
+}
+.rank li:last-child{border-bottom:0}
+.rank li .n{font-weight:900;color:#3a5070;font-variant-numeric:tabular-nums}
+.rank li:nth-child(1) .n{color:var(--neon2)}
+.rank li:nth-child(2) .n{color:#c8d5e8}
+.rank li .t{line-height:1.5}
+.rank li .t small{display:block;color:var(--muted);font-size:11.5px}
+.rank li .s{font-size:12px;color:var(--neon);white-space:nowrap}
+.logs{display:flex;flex-direction:column;gap:12px}
+.log{
+  background:#121a29;border:1px solid #1e2a3f;border-left:3px solid var(--neon);
+  border-radius:10px;padding:14px 16px;
+}
+.log .d{font-size:11.5px;color:var(--neon2);letter-spacing:1px;margin-bottom:3px}
+.log h4{font-size:14px;margin-bottom:3px}
+.log p{font-size:12.5px;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq{background:var(--bg2);border-top:1px solid var(--line)}
+.faq-list{display:flex;flex-direction:column;gap:10px;max-width:900px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;
+  transition:.2s;
+}
+details[open]{border-color:#31516b}
+summary{
+  cursor:pointer;list-style:none;font-size:14.5px;font-weight:600;padding:15px 0;
+  display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--neon);font-size:20px;font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+details p{font-size:13px;color:var(--muted);padding:0 0 16px}
+
+/* ---------- 合作 + 提交 ---------- */
+.partner-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{
+  border:1px dashed #2b3b55;border-radius:12px;padding:16px;text-align:center;
+  font-size:13px;color:#a7bad3;background:#101826;
+}
+.partner b{display:block;color:var(--txt);font-size:14px;margin-bottom:2px}
+.submit-band{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;
+  background:linear-gradient(110deg,#0f2a25,#141d30 60%,#241a2c);
+  border:1px solid #2b4152;border-radius:18px;padding:28px 30px;
+}
+.submit-band h2{font-size:24px}
+.submit-band p{font-size:13.5px;color:#a9c1d8;margin-top:6px}
+.submit-band .btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ---------- 页脚 ---------- */
+footer{background:#080c14;border-top:1px solid var(--line);padding:46px 0 26px;font-size:13px;color:#8fa0b9}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:30px}
+.foot-grid h4{font-size:13px;color:var(--txt);letter-spacing:1px;margin-bottom:12px}
+.foot-grid a{display:block;padding:3px 0;color:#8fa0b9}
+.foot-grid a:hover{color:var(--neon)}
+.foot-brand p{margin-top:10px;line-height:1.8;max-width:300px}
+.copyright{
+  border-top:1px solid #16202f;padding-top:18px;display:flex;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;font-size:12px;color:#6e809a;
+}
+
+/* ---------- 通用交互 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0f2a25;border:1px solid #2c6b5c;color:#dff8f0;padding:10px 20px;
+  border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:22px;bottom:86px;width:44px;height:44px;border-radius:50%;
+  background:var(--neon);color:#04221b;border:0;cursor:pointer;font-size:18px;font-weight:900;
+  opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(4,8,14,.72);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:300;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#111a29;border:1px solid #2b4152;border-radius:16px;max-width:520px;width:100%;
+  padding:26px;max-height:82vh;overflow:auto;
+}
+.modal h3{font-size:19px;margin-bottom:12px}
+.modal p{font-size:13.5px;color:var(--muted);margin-bottom:10px}
+.modal .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.modal label{display:block;font-size:12.5px;color:#a7bad3;margin:10px 0 4px}
+.modal input,.modal textarea{
+  width:100%;background:#0d1420;border:1px solid var(--line);border-radius:9px;
+  color:var(--txt);padding:9px 12px;font-size:13px;font-family:inherit;outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--neon)}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.share-row button{
+  border:1px solid var(--line);background:#0e1624;color:#bcd0e6;border-radius:20px;
+  padding:6px 14px;font-size:12.5px;cursor:pointer;
+}
+.share-row button:hover{border-color:var(--neon);color:var(--neon)}
+.backdrop-hint{font-size:12px;color:#6e809a;margin-top:10px}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .analysis-grid{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .board-grid{grid-template-columns:1fr}
+  .partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  :root{--stick:126px}
+}
+@media(max-width:760px){
+  nav.main,.search.desktop{display:none}
+  .burger{display:block}
+  .nav-inner{gap:12px}
+  .author-grid,.cgird,.cgrid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .submit-band{grid-template-columns:1fr}
+  .rating-summary{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .stat{padding:10px 12px}
+  .stat .num{font-size:19px}
+  section{padding:42px 0}
+  .mobile-search{display:block;padding:0 20px 10px}
+  :root{--stick:120px}
+}
+.mobile-search{display:none}
+@media(max-width:760px){
+  .mobile-search .search{width:100%}
+  .mobile-search .search input{flex:1;width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ 吸顶：公告条 + 页头 ============ -->
+<div class="sticky-top">
+  <div class="announce" id="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="txt">本周新增：<b>《老奶奶一次》冬季赛单杀合辑第 6 集</b> 上线 · 寒冬飞龙辅助出装攻略 2026 版 · 创作者「冰霜夜行者」签约官网 · 社区投稿通道已开放报名</span>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top" aria-label="Dota2老奶奶一次官方网站首页">
+        <span class="mark">寒</span>
+        <span>老奶奶一次
+          <small>DOTA2 OFFICIAL VIDEO</small>
+        </span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <a href="#analysis">关键词解析</a>
+        <a href="#videos">精选视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#comments">口碑评价</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="search desktop" role="search">
+        <input id="searchInput" type="search" placeholder="搜索英雄 / 玩法 / 作者" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+    <div class="mobile-search">
+      <div class="wrap" style="padding:0">
+        <div class="search" style="width:100%">
+          <input id="searchInputM" type="search" placeholder="搜索英雄 / 玩法 / 作者" aria-label="移动端站内搜索">
+          <button id="searchBtnM" type="button">搜索</button>
+        </div>
+      </div>
+    </div>
+    <div class="search-feedback wrap" id="searchFeedback" style="padding-left:20px"></div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#analysis">关键词解析</a>
+    <a href="#videos">精选视频</a>
+    <a href="#topics">专题企划</a>
+    <a href="#authors">创作者</a>
+    <a href="#comments">口碑评价</a>
+    <a href="#board">数据榜单</a>
+    <a href="#faq">帮助中心</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">企业级 · 官方视频门户</span>
+        <h1>dota2老奶奶一次 <span class="hl">官方网站</span></h1>
+        <p class="lead">寒冬飞龙（老奶奶）玩家的官方内容社区 —— 一次出手，决定团战走向。</p>
+        <p class="intro">作为国内深耕 Dota2 辅助垂直领域的视频内容平台，本站以「老奶奶一次」为核心命题，系统收录寒冬飞龙的单杀、救场、开团与教学影像。我们坚持原创、正版、高清的企业标准，与专业创作者共同搭建值得信赖的内容生态，让每一次技能释放都有复盘价值。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">▶ 观看精选视频</a>
+          <a class="btn btn-ghost" href="#topics">专题企划</a>
+          <a class="btn btn-gold" href="#authors">创作者名录</a>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="num">3,280<small>+</small></div>
+            <div class="lb">原创视频内容</div>
+          </div>
+          <div class="stat">
+            <div class="num">48.6<small>万</small></div>
+            <div class="lb">社区注册玩家</div>
+          </div>
+          <div class="stat">
+            <div class="num">96.4<small>%</small></div>
+            <div class="lb">用户口碑好评率</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <svg viewBox="0 0 640 480" width="100%" height="auto" role="img" aria-label="寒冬飞龙老奶奶在夜魇野区冰封中单杀敌方英雄的主视觉插画">
+            <defs>
+              <radialGradient id="hg1" cx="30%" cy="20%" r="90%">
+                <stop offset="0%" stop-color="#1d3f52"/>
+                <stop offset="55%" stop-color="#132438"/>
+                <stop offset="100%" stop-color="#080d16"/>
+              </radialGradient>
+              <linearGradient id="hg2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#7ef2d8"/>
+                <stop offset="100%" stop-color="#2a9e8b"/>
+              </linearGradient>
+              <linearGradient id="hg3" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffb347"/>
+                <stop offset="100%" stop-color="#c2652a"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="480" fill="url(#hg1)"/>
+            <g opacity="0.35" stroke="#2d5a6e" stroke-width="1">
+              <path d="M0 340 L180 280 L320 330 L470 260 L640 310"/>
+              <path d="M0 400 L160 350 L340 400 L500 340 L640 380"/>
+              <path d="M40 160 L150 120 L260 170 L380 110 L520 160"/>
+            </g>
+            <g opacity="0.5">
+              <circle cx="120" cy="90" r="2.4" fill="#7ef2d8"/>
+              <circle cx="220" cy="60" r="1.8" fill="#7ef2d8"/>
+              <circle cx="530" cy="100" r="2.2" fill="#ffb347"/>
+              <circle cx="470" cy="60" r="1.6" fill="#7ef2d8"/>
+              <circle cx="600" cy="200" r="2" fill="#7ef2d8"/>
+              <circle cx="80" cy="240" r="1.7" fill="#ffb347"/>
+            </g>
+            <!-- 冰霜风暴 -->
+            <g transform="translate(320,300)">
+              <ellipse cx="0" cy="0" rx="170" ry="46" fill="#2a9e8b" opacity="0.22"/>
+              <ellipse cx="0" cy="0" rx="110" ry="28" fill="#7ef2d8" opacity="0.28"/>
+              <g stroke="url(#hg2)" stroke-width="3" fill="none" opacity="0.9">
+                <path d="M-160 -10 Q-110 -60 -60 -20 T40 -30 T140 -12"/>
+                <path d="M-140 14 Q-80 54 -20 20 T100 26 T150 8"/>
+              </g>
+            </g>
+            <!-- 老奶奶身形 -->
+            <g transform="translate(288,140)">
+              <circle cx="52" cy="34" r="30" fill="#e8f4fb" opacity="0.9"/>
+              <path d="M22 60 Q52 46 82 60 L92 150 Q52 168 12 150 Z" fill="#3f6d86"/>
+              <path d="M22 60 Q52 46 82 60 L78 96 Q52 86 26 96 Z" fill="#7ef2d8" opacity="0.75"/>
+              <circle cx="42" cy="32" r="3.4" fill="#0b0f1a"/>
+              <circle cx="62" cy="32" r="3.4" fill="#0b0f1a"/>
+              <path d="M38 46 Q52 54 66 46" stroke="#0b0f1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M2 118 Q-20 106 -34 76" stroke="#cfe4ff" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <circle cx="-36" cy="72" r="9" fill="#7ef2d8"/>
+              <circle cx="-36" cy="72" r="18" fill="#7ef2d8" opacity="0.25"/>
+            </g>
+            <!-- 冰封之径 -->
+            <g>
+              <path d="M396 236 L520 300 L492 372 L410 330 Z" fill="#7ef2d8" opacity="0.18"/>
+              <path d="M404 250 L500 300 L478 348 L418 316 Z" fill="#cfe4ff" opacity="0.12"/>
+              <path d="M410 258 L440 274 M430 268 L456 286 M450 282 L478 300" stroke="#cfe4ff" stroke-width="2" opacity="0.65"/>
+            </g>
+            <!-- 敌方 -->
+            <g transform="translate(500,306)" opacity="0.9">
+              <circle cx="22" cy="16" r="15" fill="#8a3b56"/>
+              <path d="M8 32 Q22 24 36 32 L42 76 Q22 86 2 76 Z" fill="#5c2338"/>
+              <path d="M4 40 L-12 26" stroke="#8a3b56" stroke-width="5" stroke-linecap="round"/>
+            </g>
+            <!-- 击杀提示 -->
+            <g transform="translate(392,96)">
+              <rect x="0" y="0" width="200" height="46" rx="8" fill="#0a1119" opacity="0.85" stroke="#2a9e8b"/>
+              <text x="16" y="29" font-size="17" font-family="Segoe UI,Arial" fill="#7ef2d8" font-weight="700">FIRST BLOOD</text>
+              <text x="146" y="29" font-size="13" font-family="Segoe UI,Arial" fill="#ffb347">+ 一次</text>
+            </g>
+            <g transform="translate(60,60)">
+              <rect x="0" y="0" width="150" height="28" rx="14" fill="#0a1119" opacity="0.7"/>
+              <text x="14" y="19" font-size="12" font-family="Segoe UI,Arial" fill="#cfe4ff">寒冬飞龙 · 辅助 / 中单</text>
+            </g>
+          </svg>
+        </div>
+        <div class="badge">本季播放 <b>182.4万</b> 次</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 关键词解析 ============ -->
+  <section class="analysis" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Keyword Insight</div>
+          <h2>关键词深度解析：为什么「老奶奶一次」值得被反复研究</h2>
+          <div class="sub">从英雄机制、一次出手的时机判断，到社区共创的二次创作生态，系统讲清这个说法背后的 Dota2 内容价值。</div>
+        </div>
+      </div>
+      <div class="analysis-grid">
+        <div>
+          <h3>一、「老奶奶」不是昵称的偶然，而是英雄机制的性格化表达</h3>
+          <p>在 Dota2 的中文社区里，寒冬飞龙（Winter Wyvern）被玩家亲切地称作「老奶奶」，这个称呼最早来自她苍白的体态、缓慢却从容的施法动作，以及那种「等你冲上来再教育你」的克制气质。她的技能组决定了这个英雄几乎不靠持续输出取胜：一技能「极寒之拥」可以把队友或自己冰封，规避致命伤害并持续回复；二技能「碎裂冲击」发射冰球，命中后在落点造成范围减速与持续伤害；三技能「寒霜诅咒」让普攻附带额外魔法伤害并降低攻速；大招「寒冬诅咒」则是整个 Dota2 里最特别的控制之一——强制敌人攻击被诅咒的目标，把对手的爆发变成自伤。</p>
+          <p>正因为技能全部指向「时机」而不是「数值」，老奶奶的每一次出手都带有强烈的叙事性。官方视频门户在这个垂直领域深耕多年，发现观众最愿意反复观看的，不是碾压局里的大招扫射，而是劣势局中一次精准到毫秒的冰封救援，或者一次把敌方核心控住、让其反手打倒自家辅助的寒冬诅咒。这种「一次定生死」的张力，正是关键词「老奶奶一次」最初的情绪来源。</p>
+          <h3>二、「一次」有三层含义：一次出手、一次救场、一次翻盘</h3>
+          <p>第一层是字面上的<strong>一次出手</strong>。老奶奶的技能冷却不算短，大招在前期更是长达八十秒以上，很多新手玩家会因为「舍不得用」而错过最佳窗口。我们的原创教学内容反复强调：老奶奶的核心不是操作复杂度，而是决策频率。你要在团战开始前就判断敌方谁最可能切入、谁最可能被诅咒反打，然后把一次技能交给最值得的那个人。这种「一次」的稀缺感，让每个高光片段都显得珍贵。</p>
+          <p>第二层是<strong>一次救场</strong>。极寒之拥可以对自己施放，在高地防守、肉山团、野外遭遇战里都是关键的保命手段。老奶奶一次精准的自我冰封，往往能让对手交出全部技能却打不出击杀，随后队伍反打成功。我们收录的救场合辑里，有一条视频在社区获得超过四万次点赞，画面中玩家在残血状态下先手冰封自己，等敌方技能真空期结束再解封反打，整套操作只用了一次技能施放。</p>
+          <p>第三层是<strong>一次翻盘</strong>。寒冬诅咒的机制决定了它天然具有「以彼之矛攻彼之盾」的戏剧性：当敌方核心的攻速与暴击被放大到队友身上时，一次成功的诅咒可能直接改变比赛走向。作为持续运营的内容平台，我们不是单纯收集高光，而是把每一次翻盘拆解成可复用的决策树，供社区创作者与企业战队参考。</p>
+          <h3>三、从内容生态看「老奶奶一次」：一个垂直领域的完整运营样本</h3>
+          <p>一个英雄昵称如何成长为可持续的内容标签？这是我们作为企业级视频门户长期观察的命题。第一步是<strong>标签化</strong>：把所有与寒冬飞龙相关的视频统一归入「老奶奶一次」栏目，形成稳定的检索入口，观众搜索一次就能看到完整的英雄内容谱系。第二步是<strong>结构化</strong>：把内容拆成单杀集锦、辅助教学、出装对照、团战复盘、创作者访谈五类，每类有独立的更新节奏与审核标准，保证精品内容的密度。第三步是<strong>社区化</strong>：鼓励玩家上传自己的「一次」时刻，官方提供高清下载与二次创作素材，优秀投稿会被推荐到首页焦点位。</p>
+          <p>在这套体系下，关键词不再只是一个搜索词，而是一个有温度的品牌资产。我们统计过社区投稿的分布：单杀类内容占比约四成，救场与团战类合计约三成，教学与攻略类约两成，剩余为娱乐向剪辑与访谈。这种结构说明玩家对「老奶奶」的关注已经从爽感转向成长——他们想知道为什么这一次能成，下一次又该如何判断。也正因如此，我们坚持用户至上、匠心打磨的内容原则，每一条视频都经过人工复核，确保战术细节准确、画面高清、来源正版。</p>
+          <h3>四、行业领先的辅助内容标准，如何体现在每一次更新里</h3>
+          <p>辅助位内容长期存在两个痛点：一是素材零散，二是复盘浅尝辄止。我们以垂直领域的专业度做了三件事。其一，建立<strong>版本同步机制</strong>：每次 Dota2 大版本更新后七十二小时内，官方发布寒冬飞龙的技能与出装变动摘要，并邀请签约创作者录制对照视频，让社区第一时间获得准确信息。其二，建立<strong>决策标注体系</strong>：在重点视频中标注施法时机、站位距离、敌方技能冷却等关键信息，把「看热闹」转化为「学决策」。其三，建立<strong>口碑反馈闭环</strong>：观众可以在评论区对战术判断提出质疑，优质讨论会被整理进下一期视频的补充说明，形成内容生态的正向循环。</p>
+          <p>对普通玩家而言，这些机制最终落在一个朴素的目标上：让你在下一次开黑时，敢于在关键时刻按下那个技能。对企业与品牌合作方而言，这套标准代表可预期、可衡量、值得信赖的内容交付能力。对社区而言，它是一条持续生长的共同记忆——从第一次认识老奶奶，到第一次用她救下队友，再到第一次被官方首页推荐，每一段都值得被保存。这正是我们作为官方网站愿意长期投入的方向：让「一次」不再是偶然，而是可以被学习、被分享、被纪念的成长轨迹。</p>
+        </div>
+        <aside>
+          <div class="aside-card">
+            <h4>一次出手决策清单</h4>
+            <ol>
+              <li>先看敌方切入位技能是否就绪</li>
+              <li>确认极寒之拥能否覆盖致命爆发</li>
+              <li>判断寒冬诅咒的目标是否带有高攻速</li>
+              <li>留意队友是否已交出控制链</li>
+              <li>保留一次位移或保命道具兜底</li>
+            </ol>
+          </div>
+          <div class="aside-card">
+            <h4>内容分布</h4>
+            <p class="mini">单杀集锦 40% · 救场团战 30% · 教学攻略 20% · 访谈娱乐 10%。所有内容均经人工复核，支持高清下载与二次创作，欢迎更多创作者加入内容生态。</p>
+          </div>
+          <div class="aside-card">
+            <h4>版本提示</h4>
+            <p class="mini">当前版本下，寒冬诅咒对高攻速核心的压制收益显著提升。官方建议辅助位优先保证视野与站位，再考虑施法顺序。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 精选视频 ============ -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Featured Videos</div>
+          <h2>精选视频：老奶奶一次的每一次高光</h2>
+          <div class="sub">重点条目配缩略图，其余以文字索引呈现，方便快速检索与复盘。所有数据为站内统计，实时更新。</div>
+        </div>
+        <a class="btn btn-ghost" href="#board">查看完整榜单</a>
+      </div>
+
+      <div class="video-grid">
+        <article class="feature-video">
+          <div class="cover">
+            <img alt="寒冬飞龙在夜魇野区冰封自己后反打，完成一次单杀的封面图" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2314273a'/%3E%3Cstop offset='1' stop-color='%23080d16'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='720' height='405' fill='url(%23a)'/%3E%3Cg opacity='.3' stroke='%232d5a6e'%3E%3Cpath d='M0 300 L140 250 L280 300 L420 240 L560 290 L720 250'/%3E%3Cpath d='M0 350 L160 310 L320 355 L480 300 L640 340 L720 320'/%3E%3C/g%3E%3Ccircle cx='360' cy='200' r='120' fill='%232a9e8b' opacity='.16'/%3E%3Ccircle cx='360' cy='200' r='78' fill='%237ef2d8' opacity='.22'/%3E%3Cg transform='translate(300,120)'%3E%3Ccircle cx='60' cy='34' r='32' fill='%23e8f4fb'/%3E%3Cpath d='M28 62 Q60 46 92 62 L102 158 Q60 176 18 158 Z' fill='%233f6d86'/%3E%3Ccircle cx='48' cy='32' r='3.6' fill='%230b0f1a'/%3E%3Ccircle cx='72' cy='32' r='3.6' fill='%230b0f1a'/%3E%3Cpath d='M42 48 Q60 58 78 48' stroke='%230b0f1a' stroke-width='3.4' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(470,240)' opacity='.9'%3E%3Ccircle cx='26' cy='18' r='17' fill='%238a3b56'/%3E%3Cpath d='M8 36 Q26 26 44 36 L50 86 Q26 98 2 86 Z' fill='%235c2338'/%3E%3C/g%3E%3Cg transform='translate(230,60)'%3E%3Crect width='210' height='40' rx='8' fill='%230a1119' opacity='.85' stroke='%232a9e8b'/%3E%3Ctext x='14' y='26' font-size='16' font-family='Segoe UI,Arial' fill='%237ef2d8' font-weight='700'%3EONE SHOT COMBO%3C/text%3E%3C/g%3E%3C/svg%3E" width="720" height="405" loading="lazy">
+            <div class="play"><span>▶</span></div>
+          </div>
+          <div class="feature-body">
+            <div class="tagrow">
+              <span class="tag hot">本周焦点</span>
+              <span class="tag">单杀集锦</span>
+              <span class="tag">辅助进阶</span>
+            </div>
+            <h3>残血冰封反打：一次自我冻结换来三杀的中单教学</h3>
+            <p>对局前中期劣势，敌方影魔带线压塔。老奶奶先用碎裂冲击清兵减速，随后残血自我冰封规避大招伤害，解封瞬间寒冬诅咒控住双人，配合队友完成反打。视频完整标注了三次关键技能窗口与站位距离。</p>
+            <div class="meta">
+              <span>作者：冰霜夜行者</span><span>时长 12:48</span><span>更新于 11-26</span>
+            </div>
+            <div class="actions">
+              <button class="act like" data-count="4821" type="button"><span>▲</span> 点赞 <b>4821</b></button>
+              <button class="act fav" type="button"><span class="heart">♡</span> 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+              <button class="act share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <div class="vitem">
+            <div>
+              <h4>辅助视角：老奶奶一次救场，把大哥从死亡线上拉回来</h4>
+              <div class="small">冰霜夜行者 · 时长 09:12 · 播放 12.6万</div>
+              <div class="acts">
+                <button class="act like" data-count="1860" type="button"><span>▲</span> 点赞 <b>1860</b></button>
+                <button class="act fav" type="button"><span class="heart">♡</span> 收藏</button>
+              </div>
+            </div>
+            <div class="no">01</div>
+          </div>
+          <div class="vitem">
+            <div>
+              <h4>出装对照：秘法鞋还是护腕？三种开局思路实测</h4>
+              <div class="small">老王不熬夜 · 时长 15:30 · 播放 9.8万</div>
+              <div class="acts">
+                <button class="act like" data-count="1324" type="button"><span>▲</span> 点赞 <b>1324</b></button>
+                <button class="act fav" type="button"><span class="heart">♡</span> 收藏</button>
+              </div>
+            </div>
+            <div class="no">02</div>
+          </div>
+          <div class="vitem">
+            <div>
+              <h4>寒冬诅咒的目标选择：一次施法如何打崩敌方节奏</h4>
+              <div class="small">逆风局研究所 · 时长 18:05 · 播放 8.3万</div>
+              <div class="acts">
+                <button class="act like" data-count="1102" type="button"><span>▲</span> 点赞 <b>1102</b></button>
+                <button class="act fav" type="button"><span class="heart">♡</span> 收藏</button>
+              </div>
+            </div>
+            <div class="no">03</div>
+          </div>
+          <div class="vitem">
+            <div>
+              <h4>路人局沟通实录：一次开团前的三十秒指挥</h4>
+              <div class="small">音浪不回头 · 时长 07:44 · 播放 6.1万</div>
+              <div class="acts">
+                <button class="act like" data-count="876" type="button"><span>▲</span> 点赞 <b>876</b></button>
+                <button class="act fav" type="button"><span class="heart">♡</span> 收藏</button>
+              </div>
+            </div>
+            <div class="no">04</div>
+          </div>
+          <div class="vitem">
+            <div>
+              <h4>版本速报：新补丁下老奶奶技能的收益变化</h4>
+              <div class="small">官方内容组 · 时长 06:20 · 播放 5.4万</div>
+              <div class="acts">
+                <button class="act like" data-count="721" type="button"><span>▲</span> 点赞 <b>721</b></button>
+                <button class="act fav" type="button"><span class="heart">♡</span> 收藏</button>
+              </div>
+            </div>
+            <div class="no">05</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 专题企划 ============ -->
+  <section class="topics" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Series &amp; Projects</div>
+          <h2>专题企划：把「一次」做成可持续的内容企划</h2>
+          <div class="sub">三大专题由官方内容组与签约创作者共同运营，持续更新，支持社区投稿与投票。</div>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <div class="cover">
+            <img alt="冬季赛老奶奶单杀合辑专题封面，冰霜风暴与击杀提示图形" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 280'%3E%3Cdefs%3E%3ClinearGradient id='b' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231b3346'/%3E%3Cstop offset='1' stop-color='%230c1420'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='280' fill='url(%23b)'/%3E%3Cg opacity='.35' stroke='%232d5a6e'%3E%3Cpath d='M0 210 L120 170 L240 210 L360 160 L480 200 L640 170'/%3E%3C/g%3E%3Cg stroke='%237ef2d8' stroke-width='3' fill='none' opacity='.8'%3E%3Cpath d='M90 150 Q160 100 230 145 T370 135 T510 150'/%3E%3Cpath d='M110 180 Q180 220 250 185 T390 195 T520 175'/%3E%3C/g%3E%3Ccircle cx='320' cy='140' r='52' fill='%237ef2d8' opacity='.2'/%3E%3Cg transform='translate(288,80)'%3E%3Ccircle cx='32' cy='26' r='24' fill='%23e8f4fb'/%3E%3Cpath d='M8 48 Q32 38 56 48 L64 120 Q32 132 0 120 Z' fill='%233f6d86'/%3E%3C/g%3E%3Cg transform='translate(56,50)'%3E%3Crect width='150' height='30' rx='6' fill='%230a1119' opacity='.8'/%3E%3Ctext x='12' y='20' font-size='13' font-family='Segoe UI,Arial' fill='%23ffb347'%3EWINTER CUP%3C/text%3E%3C/g%3E%3C/svg%3E" width="640" height="280" loading="lazy">
+          </div>
+          <span class="status">更新中 · 第 6 集</span>
+          <h3>《老奶奶一次》冬季赛单杀合辑</h3>
+          <p>收录本赛季社区投稿的高质量单杀片段，每集配战术标注与作者自述，官方高清正版发布。</p>
+          <ul>
+            <li>第 6 集：残血冰封反打三杀</li>
+            <li>第 5 集：中路越塔的一次判断</li>
+            <li>第 4 集：野区遭遇的走位细节</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <span class="status done">已完结 · 全 8 期</span>
+          <h3>辅助成长课：从不会用到敢用一次</h3>
+          <p>面向新手与回流玩家的系统教学专题，从技能机制到团战指挥，逐期拆解决策逻辑。</p>
+          <ul>
+            <li>第 8 期：劣势局的心态与节奏</li>
+            <li>第 7 期：视野布控与信息判断</li>
+            <li>第 6 期：极寒之拥的六种用法</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <div class="cover">
+            <img alt="创作者访谈专题封面，两位创作者头像与麦克风图形" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 280'%3E%3Crect width='640' height='280' fill='%23121b2b'/%3E%3Cg opacity='.4'%3E%3Ccircle cx='150' cy='140' r='70' fill='%23ffb347' opacity='.2'/%3E%3Ccircle cx='470' cy='140' r='70' fill='%2345e0c0' opacity='.2'/%3E%3C/g%3E%3Cg transform='translate(120,80)'%3E%3Ccircle cx='30' cy='30' r='28' fill='%23ffb347'/%3E%3Cpath d='M4 58 Q30 42 56 58 L62 120 Q30 134 -2 120 Z' fill='%23663f1c'/%3E%3C/g%3E%3Cg transform='translate(440,80)'%3E%3Ccircle cx='30' cy='30' r='28' fill='%2345e0c0'/%3E%3Cpath d='M4 58 Q30 42 56 58 L62 120 Q30 134 -2 120 Z' fill='%231b6b5c'/%3E%3C/g%3E%3Cg transform='translate(280,110)'%3E%3Crect x='0' y='0' width='80' height='60' rx='30' fill='%23e6edf7' opacity='.14'/%3E%3Cpath d='M40 14 L40 46' stroke='%23e6edf7' stroke-width='4' opacity='.7'/%3E%3C/g%3E%3Ctext x='320' y='250' text-anchor='middle' font-size='15' font-family='Segoe UI,Arial' fill='%23cfe4ff'%3E创作者访谈 · 一次对话%3C/text%3E%3C/svg%3E" width="640" height="280" loading="lazy">
+          </div>
+          <span class="status">筹备中 · 招募嘉宾</span>
+          <h3>创作者访谈：他们为什么反复讲同一个英雄</h3>
+          <p>与站内六位签约创作者进行长谈，聊内容选择、社区反馈与辅助位内容的长期价值。</p>
+          <ul>
+            <li>访谈一：从路人局到内容创作</li>
+            <li>访谈二：如何评价一次好施法</li>
+            <li>访谈三：社区共创的边界与温度</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 创作者 ============ -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Creators</div>
+          <h2>创作者矩阵：官方签约与社区活跃作者</h2>
+          <div class="sub">优质创作者是内容生态的核心。以下作者均通过官方认证，持续产出原创精品内容。</div>
+        </div>
+        <a class="btn btn-gold" href="#submit">申请成为创作者</a>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#7ef2d8,#2a9e8b)">冰</div>
+          <div>
+            <h3>冰霜夜行者</h3>
+            <div class="field">擅长：单杀集锦 · 辅助进阶</div>
+            <p>职业辅助退役后转做内容创作，专注寒冬飞龙六年。习惯把每一局的关键决策画成时间轴，视频节奏克制、信息密度高，被社区称为「最像教学片的集锦作者」。坚持原创拍摄与正版素材，多次参与官方专题企划。</p>
+            <div class="stats-row"><span>作品 <b>268</b></span><span>粉丝 <b>18.4万</b></span><button class="lnk" type="button" data-author="冰霜夜行者：职业辅助退役后转做内容创作，专注寒冬飞龙六年，代表作《残血冰封反打》系列。" >作者信息</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#ffb347,#c2652a)">王</div>
+          <div>
+            <h3>老王不熬夜</h3>
+            <div class="field">擅长：出装对照 · 数据分析</div>
+            <p>前电竞数据分析师，擅长用表格和胜率曲线讲清一个出装选择背后的逻辑。视频常见大量实测对照，语气平实不夸张。他希望帮助普通玩家建立「用数据说话」的习惯，而不是盲从高分局套路。</p>
+            <div class="stats-row"><span>作品 <b>192</b></span><span>粉丝 <b>12.7万</b></span><button class="lnk" type="button" data-author="老王不熬夜：前电竞数据分析师，擅长用胜率曲线与实测对照讲解出装选择。">作者信息</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#8fb4ff,#3b5bd6)">逆</div>
+          <div>
+            <h3>逆风局研究所</h3>
+            <div class="field">擅长：团战复盘 · 决策树</div>
+            <p>三人小团队运营，主打深度复盘。每条视频都会还原比赛的关键五分钟，用分支图展示「如果当时不这么做会怎样」。内容偏硬核，但在进阶玩家中有很高口碑，多次被官方推荐为精品内容。</p>
+            <div class="stats-row"><span>作品 <b>145</b></span><span>粉丝 <b>9.6万</b></span><button class="lnk" type="button" data-author="逆风局研究所：三人复盘团队，用分支图还原关键五分钟的决策过程。">作者信息</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#ff8fb0,#c93b6b)">音</div>
+          <div>
+            <h3>音浪不回头</h3>
+            <div class="field">擅长：路人局实录 · 沟通现场</div>
+            <p>以「真实」为创作原则，几乎不剪辑语音沟通，完整呈现路人局里的指挥、误会与和解。她的视频让很多玩家第一次意识到，辅助的价值不只在技能，还在把五个人拧成一股绳。社区互动极其活跃。</p>
+            <div class="stats-row"><span>作品 <b>210</b></span><span>粉丝 <b>15.2万</b></span><button class="lnk" type="button" data-author="音浪不回头：坚持真实记录的沟通流作者，完整呈现路人局指挥与配合。">作者信息</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 评论 + 评分 ============ -->
+  <section class="comments" id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Community Voices</div>
+          <h2>社区口碑：来自玩家与创作者的真实评价</h2>
+          <div class="sub">评分与评论来自站内真实用户，官方对优质反馈进行整理与回应，持续优化内容品质。</div>
+        </div>
+      </div>
+
+      <div class="rating-summary">
+        <div class="big">9.6<small> / 10</small><div style="font-size:12px;color:#93a3bd;font-weight:400;margin-top:4px">共 12,846 条评价</div></div>
+        <div class="bars">
+          <div class="bar"><span>内容专业度</span><span class="track"><span class="fill" style="width:96%"></span></span><span>96%</span></div>
+          <div class="bar"><span>画质与剪辑</span><span class="track"><span class="fill" style="width:94%"></span></span><span>94%</span></div>
+          <div class="bar"><span>社区氛围</span><span class="track"><span class="fill" style="width:97%"></span></span><span>97%</span></div>
+          <div class="bar"><span>更新稳定性</span><span class="track"><span class="fill" style="width:92%"></span></span><span>92%</span></div>
+        </div>
+      </div>
+
+      <div class="cgrid">
+        <div class="comment">
+          <div class="top"><span class="dot" style="background:#7ef2d8">凯</span><span class="who">卡尔打不过</span><span class="star">★★★★★</span></div>
+          <p>看了三期辅助成长课，终于敢在团战里按大招了。以前总觉得老奶奶操作难，其实难的是判断，这个站讲得很清楚。</p>
+        </div>
+        <div class="comment">
+          <div class="top"><span class="dot" style="background:#ffb347">莲</span><span class="who">莲花池边</span><span class="star">★★★★★</span></div>
+          <p>画质是真的好，标注也细。唯一想提的建议是希望多出一点低分局的内容，高分局的节奏有时候学不来。</p>
+        </div>
+        <div class="comment">
+          <div class="top"><span class="dot" style="background:#8fb4ff">苏</span><span class="who">苏州河畔</span><span class="star">★★★★☆</span></div>
+          <p>单杀合辑很爽，但更喜欢救场那一类。有一次照着视频自我冰封救人，队友在语音里喊了一声漂亮，那种感觉很难形容。</p>
+        </div>
+        <div class="comment">
+          <div class="top"><span class="dot" style="background:#ff8fb0">猫</span><span class="who">猫头鹰夜班</span><span class="star">★★★★★</span></div>
+          <p>作为内容创作者，这里的审核标准很严，但也正是这样社区口碑才立得住。投过一次稿，编辑给了很详细的修改意见。</p>
+        </div>
+        <div class="comment">
+          <div class="top"><span class="dot" style="background:#45e0c0">刀</span><span class="who">刀塔老张</span><span class="star">★★★★☆</span></div>
+          <p>希望专题更新再快一点，冬季赛合辑第六集等了两周。不过每次更新质量都稳定，也就忍了。</p>
+        </div>
+        <div class="comment">
+          <div class="top"><span class="dot" style="background:#c9a0ff">七</span><span class="who">七秒记忆</span><span class="star">★★★★★</span></div>
+          <p>从完全不会玩辅助，到现在天梯能做到稳定保人。这个站像一个持续运营的课堂，很难得的是它不浮躁。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 榜单 + 动态 + 合作 ============ -->
+  <section id="board">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Ranking &amp; Updates</div>
+          <h2>数据榜单与企业动态：官方发布的每周观察</h2>
+          <div class="sub">热度榜依据播放、点赞、收藏与评论区质量综合计算，每七天更新一次。</div>
+        </div>
+      </div>
+      <div class="board-grid">
+        <div class="rank">
+          <div class="rh"><b>本周热度榜</b><span>·</span><span>寒冬飞龙内容专区</span><span>·</span><span>更新于 11-27</span></div>
+          <ol>
+            <li><span class="n">1</span><span class="t">残血冰封反打：一次自我冻结换来三杀<small>冰霜夜行者 · 播放 18.2万</small></span><span class="s">98.6</span></li>
+            <li><span class="n">2</span><span class="t">冬季赛第六集：中路越塔的那一次判断<small>官方内容组 · 播放 14.7万</small></span><span class="s">96.2</span></li>
+            <li><span class="n">3</span><span class="t">辅助出装实测：秘法鞋与护腕的真实差距<small>老王不熬夜 · 播放 11.3万</small></span><span class="s">94.8</span></li>
+            <li><span class="n">4</span><span class="t">路人局沟通实录：三十秒指挥扭转战局<small>音浪不回头 · 播放 9.6万</small></span><span class="s">92.4</span></li>
+            <li><span class="n">5</span><span class="t">寒冬诅咒目标选择的三个优先级<small>逆风局研究所 · 播放 8.1万</small></span><span class="s">90.9</span></li>
+            <li><span class="n">6</span><span class="t">新人向：第一次玩老奶奶该练什么<small>官方内容组 · 播放 7.4万</small></span><span class="s">89.3</span></li>
+          </ol>
+        </div>
+        <div class="logs">
+          <div class="log">
+            <div class="d">2026-11-26 · 官方发布</div>
+            <h4>《老奶奶一次》冬季赛合辑第六集上线</h4>
+            <p>本期收录四段社区投稿单杀，全部经过战术标注与画质修复，支持高清下载。</p>
+          </div>
+          <div class="log">
+            <div class="d">2026-11-22 · 内容生态</div>
+            <h4>创作者「冰霜夜行者」正式签约官网</h4>
+            <p>双方将在辅助教学、专题企划与社区活动三个方向展开长期合作。</p>
+          </div>
+          <div class="log">
+            <div class="d">2026-11-18 · 版本同步</div>
+            <h4>新补丁寒冬飞龙技能收益速报</h4>
+            <p>官方内容组发布七十二小时版本摘要，配套对照视频已同步更新。</p>
+          </div>
+          <div class="log">
+            <div class="d">2026-11-12 · 社区活动</div>
+            <h4>「一次救场」主题投稿挑战开启报名</h4>
+            <p>活动持续三周，优秀作品将获得首页推荐与官方周边礼包。</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:28px">
+        <div class="sec-head" style="margin-bottom:16px">
+          <div><h2 style="font-size:19px">合作品牌与伙伴</h2></div>
+        </div>
+        <div class="partner-grid">
+          <div class="partner"><b>星弧外设</b>电竞外设合作</div>
+          <div class="partner"><b>深夜网吧</b>线下观赛支持</div>
+          <div class="partner"><b>像素云</b>高清渲染支持</div>
+          <div class="partner"><b>青柠能量</b>社区活动赞助</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Help Center</div>
+          <h2>帮助中心：关于官网使用的常见问题</h2>
+          <div class="sub">若遇到视频加载、投稿审核或账号相关问题，可先查阅以下说明。</div>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>本站是官方网站吗？内容来源是否正版？</summary>
+          <p>是的，本站为「Dota2老奶奶一次」官方视频门户，所有签约创作者内容均经过授权审核，社区投稿需通过原创声明。我们坚持正版、高清、可追溯的内容标准，侵权内容会在核实后下架。</p>
+        </details>
+        <details>
+          <summary>如何投稿自己的「老奶奶一次」高光片段？</summary>
+          <p>可通过页面底部「创作投稿」入口提交，需填写视频链接、英雄使用说明与简要战术复盘。审核周期通常为三到五个工作日，通过后会收到站内通知。</p>
+        </details>
+        <details>
+          <summary>视频里的战术标注是怎么做的？</summary>
+          <p>官方内容组与作者共同完成：先由作者提供原始对局与决策自述，再由编辑团队在关键时间点标注技能冷却、站位距离与备选方案，确保教学信息准确可复用。</p>
+        </details>
+        <details>
+          <summary>为什么有些视频需要登录才能观看高清版本？</summary>
+          <p>高清与下载功能面向注册用户开放，用于保障创作者权益并统计内容传播数据。登录后可在个人中心查看收藏与观看记录。</p>
+        </details>
+        <details>
+          <summary>专题企划的更新周期是多久？</summary>
+          <p>《老奶奶一次》单杀合辑为双周更新，辅助成长课为季度专题，创作者访谈按嘉宾排期更新。具体进度会在企业动态中同步。</p>
+        </details>
+        <details>
+          <summary>如何申请成为官方签约创作者？</summary>
+          <p>需要提供至少五条原创作品、稳定的更新计划与内容方向说明。我们更看重持续运营能力与专业度，而不仅是单条爆款数据。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 投稿 ============ -->
+  <section id="submit" style="padding-top:0">
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <h2>把你的一次，交给社区记住</h2>
+          <p>投稿通道长期开放，支持视频上传、攻略投稿与创意脚本。官方为优质内容提供高清下载、首页推荐与创作者认证支持。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-primary" id="submitBtn" type="button">立即投稿</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">反馈建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="margin-bottom:6px">
+          <span class="mark">寒</span>
+          <span>老奶奶一次<small>DOTA2 OFFICIAL VIDEO</small></span>
+        </div>
+        <p>Dota2老奶奶一次官方网站，专注寒冬飞龙英雄内容的原创视频社区。作为垂直领域持续运营的企业级平台，我们与创作者共同维护值得信赖的内容生态，坚持用户至上与匠心标准。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#analysis">关键词解析</a>
+        <a href="#videos">精选视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <a href="#comments">口碑评价</a>
+        <a href="#board">数据榜单</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#submit">创作投稿</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <a href="#submit">合作与商务</a>
+        <a href="#submit">版权与举报</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 老奶奶一次官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容均为原创或已获授权 · 高清正版 · 备案号：浙ICP备2026018723号-1</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal">
+    <h3>创作投稿</h3>
+    <p>填写基本信息，官方内容组会在三到五个工作日内回复审核结果。</p>
+    <label for="subName">你的昵称</label>
+    <input id="subName" type="text" placeholder="例如：冰霜夜行者">
+    <label for="subTitle">作品标题</label>
+    <input id="subTitle" type="text" placeholder="例如：一次自我冰封后的反打">
+    <label for="subDesc">简要说明</label>
+    <textarea id="subDesc" rows="3" placeholder="说明对局阶段、关键决策与你想分享的经验"></textarea>
+    <div class="row">
+      <button class="btn btn-primary" id="submitOk" type="button">提交</button>
+      <button class="btn btn-ghost modal-close" type="button">取消</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="reportModal">
+  <div class="modal">
+    <h3>反馈建议</h3>
+    <p>你的意见会直接进入编辑团队的内容优化清单。</p>
+    <label for="repText">反馈内容</label>
+    <textarea id="repText" rows="4" placeholder="请描述你遇到的问题或建议"></textarea>
+    <div class="row">
+      <button class="btn btn-primary" id="reportOk" type="button">发送</button>
+      <button class="btn btn-ghost modal-close" type="button">取消</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal">
+    <h3>分享这条内容</h3>
+    <p id="shareTitle">残血冰封反打：一次自我冻结换来三杀的中单教学</p>
+    <div class="share-row">
+      <button type="button" data-share="微信">微信</button>
+      <button type="button" data-share="微博">微博</button>
+      <button type="button" data-share="QQ">QQ</button>
+      <button type="button" data-share="复制链接" class="copy">复制链接</button>
+    </div>
+    <p class="backdrop-hint">提示：可直接复制链接分享给队友，一起复盘这一次的关键决策。</p>
+    <div class="row"><button class="btn btn-ghost modal-close" type="button">关闭</button></div>
+  </div>
+</div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal">
+    <h3 id="authorName">作者信息</h3>
+    <p id="authorDesc"></p>
+    <div class="row"><button class="btn btn-ghost modal-close" type="button">关闭</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 移动端导航
+  var burger=document.getElementById('burger');
+  var mobileMenu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  // 搜索反馈
+  var feedback=document.getElementById('searchFeedback');
+  var seeds=['老奶奶一次','寒冬飞龙','单杀集锦','辅助教学','冬季赛合辑','出装对照','团战复盘','创作者访谈'];
+  function doSearch(val){
+    var q=(val||'').trim();
+    if(!q){
+      feedback.textContent='请输入关键词，例如：老奶奶一次 / 辅助教学';
+      feedback.classList.add('show');
+      return;
+    }
+    var hit=seeds.filter(function(s){return s.indexOf(q)>-1 || q.indexOf(s)>-1;});
+    if(hit.length){
+      feedback.textContent='为你找到 '+hit.length+' 组相关内容：'+hit.join(' · ')+'（可在下方内容区继续浏览）';
+    }else{
+      feedback.textContent='暂未找到「'+q+'」的直接结果，推荐浏览精选视频与关键词解析板块';
+    }
+    feedback.classList.add('show');
+    setTimeout(function(){feedback.classList.remove('show');},5200);
+  }
+  document.getElementById('searchBtn').addEventListener('click',function(){doSearch(document.getElementById('searchInput').value);});
+  document.getElementById('searchInput').addEventListener('keydown',function(e){if(e.key==='Enter'){doSearch(this.value);}});
+  document.getElementById('searchBtnM').addEventListener('click',function(){doSearch(document.getElementById('searchInputM').value);});
+  document.getElementById('searchInputM').addEventListener('keydown',function(e){if(e.key==='Enter'){doSearch(this.value);}});
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count')||'0',10);
+      var b=btn.querySelector('b');
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        b.textContent=base;
+      }else{
+        btn.classList.add('on');
+        b.textContent=(base+1);
+      }
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var heart=btn.querySelector('.heart');
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        heart.textContent='♡';
+        btn.innerHTML='<span class="heart">♡</span> 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.innerHTML='<span class="heart">♥</span> 已收藏';
+        toast('已加入收藏，可在个人中心查看');
+      }
+    });
+  });
+
+  // 复制链接
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制');},function(){toast('复制失败，请手动复制');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;
+      document.body.appendChild(t);
+      t.select();
+      try{document.execCommand('copy');toast('链接已复制');}catch(e){toast('复制失败，请手动复制');}
+      document.body.removeChild(t);
+    }
+  }
+  document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',copyLink);});
+
+  // 弹窗通用
+  function openModal(id){document.getElementById(id).classList.add('show');}
+  function closeAll(){document.querySelectorAll('.modal-mask').forEach(function(m){m.classList.remove('show');});}
+  document.querySelectorAll('.modal-close').forEach(function(b){b.addEventListener('click',closeAll);});
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click',function(e){if(e.target===m){closeAll();}});
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();}});
+
+  // 分享
+  document.querySelectorAll('.act.share').forEach(function(b){
+    b.addEventListener('click',function(){openModal('shareModal');});
+  });
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click',function(){
+      toast('已唤起'+b.getAttribute('data-share')+'分享');
+    });
+  });
+
+  // 投稿
+  document.getElementById('submitBtn').addEventListener('click',function(){openModal('submitModal');});
+  document.getElementById('submitOk').addEventListener('click',function(){
+    var n=document.getElementById('subName').value.trim();
+    if(!n){toast('请先填写昵称');return;}
+    closeAll();
+    toast('投稿已提交，审核结果将通过站内通知发送');
+    document.getElementById('subName').value='';
+    document.getElementById('subTitle').value='';
+    document.getElementById('subDesc').value='';
+  });
+
+  // 反馈
+  document.getElementById('reportBtn').addEventListener('click',function(){openModal('reportModal');});
+  document.getElementById('reportOk').addEventListener('click',function(){
+    var t=document.getElementById('repText').value.trim();
+    if(!t){toast('请填写反馈内容');return;}
+    closeAll();
+    toast('反馈已发送，感谢你的建议');
+    document.getElementById('repText').value='';
+  });
+
+  // 作者信息
+  document.querySelectorAll('[data-author]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var info=b.getAttribute('data-author');
+      var idx=info.indexOf('：');
+      document.getElementById('authorName').textContent=idx>-1?info.slice(0,idx):'作者信息';
+      document.getElementById('authorDesc').textContent=idx>-1?info.slice(idx+1):info;
+      openModal('authorModal');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+            </html>
